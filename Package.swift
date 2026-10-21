@@ -21,10 +21,10 @@ let package = Package(
     ],
     targets: [
         .binaryTarget(name: "StreamChat",
-                      url: "https://github.com/GetStream/stream-chat-swift/releases/download/4.102.1/StreamChat.zip",
-                      checksum: "7d75c49b43d3c282c42a0b571a1f5a3b766d55bd17bc800192b06ed0df011360"),
+                      url: "https://github.com/GetStream/stream-chat-swift/releases/download/4.103.0/StreamChat.zip",
+                      checksum: "1f3caf9a6d69b36b0340f1e9b1c727f05e07435219295cd4f21530e664da6168"),
         .binaryTarget(name: "StreamChatUI",
-                      url: "https://github.com/GetStream/stream-chat-swift/releases/download/4.102.1/StreamChatUI.zip",
-                      checksum: "eecf47b45e804629ef7735d5579262c70abaab2ca4a0017b7a4eb0b709bb4125")
+                      url: "https://github.com/GetStream/stream-chat-swift/releases/download/4.103.0/StreamChatUI.zip",
+                      checksum: "0fb1d12db531dcbc3a361277a0b8e460bd6b2020ed83992628de6c73f0d42cc2")
     ]
 )
